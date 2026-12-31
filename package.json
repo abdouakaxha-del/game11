@@ -1,0 +1,15 @@
+{
+  "name": "wild-heroes-3d",
+  "version": "1.1.0",
+  "description": "أبطال البرية — لعبة بقاء ثلاثية الأبعاد بنموذج GLTF يعمل دون اتصال",
+  "private": true,
+  "dependencies": {
+    "@capacitor/android": "^6.0.0",
+    "@capacitor/cli": "^6.0.0",
+    "@capacitor/core": "^6.0.0"
+  },
+  "scripts": {
+    "sync": "cap sync",
+    "open": "cap open android"
+  }
+}
