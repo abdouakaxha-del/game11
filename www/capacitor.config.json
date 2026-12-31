@@ -1,0 +1,11 @@
+{
+  "appId": "com.wildheroes.game",
+  "appName": "أبطال البرية",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
